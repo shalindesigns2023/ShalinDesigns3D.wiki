@@ -2,7 +2,7 @@
 
 Are you looking for [furniture design](https://shalindesigns.com/3d-furniture-design/) ideas for your living room to make it a modern and stylish space? The right furniture can make all the difference! In this blog post, we will explore the top modern furniture design ideas for your living room. From sleek sofas to statement chairs, these ideas will help you create a contemporary and inviting atmosphere. Let’s check!
 
-# ** Furniture Design Ideas for Living Room**
+# Furniture Design Ideas for Living Room
 
 ## **Minimalist Sofas**
 
@@ -17,4 +17,4 @@ Flexibility is key, and modular sectionals offer just that. These versatile furn
 
 You can create various seating configurations based on your needs, making it an excellent choice for entertaining guests. The pieces can be arranged in varieties, such as a U-shape, an L-shape, or a straight line.
 
-Read More: https://shalindesigns.com/blog/top-10-modern-furniture-design-ideas-for-living-room/
+**Read More: https://shalindesigns.com/blog/top-10-modern-furniture-design-ideas-for-living-room/**

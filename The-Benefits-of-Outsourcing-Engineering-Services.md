@@ -7,21 +7,21 @@ Many [engineering and manufacturing companies](https://shalindesigns.com/enginee
 
 ## FOLLOWING ARE THE BENEFITS OF OUTSOURCING INCLUDE :
 
-Zero HR efforts and expenses
-No administrative expenses
-Lower hourly rates for qualified developers
-A Sizeable Reduction in Overhead Expenses
-Ability to allocate time and resources to growth.
-Less office space is required.
-Higher client satisfaction.
-Fast Turnaround Time
+* Zero HR efforts and expenses
+* No administrative expenses
+* Lower hourly rates for qualified developers
+* A Sizeable Reduction in Overhead Expenses
+* Ability to allocate time and resources to growth.
+* Less office space is required.
+* Higher client satisfaction.
+* Fast Turnaround Time
 
 ## WHY OUTSOURCE TO SHALIN DESIGNS CAD SERVICES ?
 
-We use the latest tools and technology, all housed inside our modern design facilities
-Some of our design engineers have around 5+ years of engineering design experience
-Our [CAD design services](https://shalindesigns.com/cad-design/) are completed by Shalin Designs ENGINEERS, not just CAD operators or consultant
-Our professional approach towards achieving a 100% quality design solution
-The invaluable experience of our 30+ strong internal engineering designer’s team
+* We use the latest tools and technology, all housed inside our modern design facilities
+* Some of our design engineers have around 5+ years of engineering design experience
+* Our [CAD design services](https://shalindesigns.com/cad-design/) are completed by Shalin Designs ENGINEERS, not just CAD operators or consultant
+* Our professional approach towards achieving a 100% quality design solution
+* The invaluable experience of our 30+ strong internal engineering designer’s team
 
 **Read here: https://shalindesigns.com/blog/benefits-of-outsourcing-engineering-services/**
